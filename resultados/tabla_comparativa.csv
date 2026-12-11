@@ -1,0 +1,9 @@
+﻿variante,tecnica,archivo,accuracy,delta_pp,tamano_kb,tamano_gzip_kb,lat_media_ms,lat_p95_ms,nota,cumple_calidad,cumple_velocidad,cumple_recursos,cumple_todo,misma_clase_que_keras,max_dif_prob,acc_sin_ft,sparsity_real
+Base (.keras),línea base,modelo_resenas_unidad3.keras,0.9738095238095238,0.0,267.0830078125,213.412109375,32.69441466710608,33.29425000047195,archivo incluye el estado del optimizador y el vectorizador,True,False,False,False,,,,
+TFLite float32 (referencia),conversión,modelo_float32.tflite,0.9738095238095238,0.0,85.7890625,72.1767578125,0.04574800002349851,0.04590999960782938,,True,True,False,False,1.0,8.344650268554688e-07,,
+TFLite dynamic range (int8),cuantificación,modelo_dynamic_range.tflite,0.9738095238095238,0.0,36.515625,24.599609375,0.04481433342637805,0.0450000079581514,,True,True,True,True,1.0,0.012401312589645386,,
+TFLite float16,cuantificación,modelo_float16.tflite,0.9738095238095238,0.0,50.73828125,38.47265625,0.047102333386040605,0.048205003258772194,,True,True,False,False,1.0,0.0006077289581298828,,
+Podado 50 % + fine-tuning (TFLite float32),poda,podado_50_float32.tflite,0.9809523809523809,0.7142857142857117,85.7890625,45.1103515625,0.04680833347568599,0.05020000389777124,,True,True,False,False,,,0.9666666388511658,0.5
+Podado 80 % + fine-tuning (TFLite float32),poda,podado_80_float32.tflite,0.9071428571428571,-6.666666666666665,85.80078125,24.4677734375,0.04573633258890671,0.04630000330507755,,False,True,False,False,,,0.4714285731315613,0.799913569576491
+ONNX Runtime (float32),ONNX,modelo.onnx,0.9738095238095238,0.0,90.65625,71.2568359375,0.45135099993785843,0.46938000596128415,,True,True,False,False,1.0,6.556510925292969e-07,,
+ONNX Runtime cuantificado (int8 dinámico),ONNX + cuantificación,modelo_int8.onnx,0.9738095238095238,0.0,48.7060546875,22.66796875,0.4452973339842477,0.46699500235263264,,True,True,False,False,1.0,0.01901334524154663,,

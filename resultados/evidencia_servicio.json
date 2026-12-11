@@ -1,0 +1,273 @@
+{
+  "url": "http://127.0.0.1:8000",
+  "salud": {
+    "estado": "ok",
+    "modelo": "modelo.tflite",
+    "version": "1.0.0",
+    "variante": "TFLite dynamic range (int8) - LSTM Evaluación 3"
+  },
+  "comentarios": [
+    {
+      "n": 1,
+      "texto": "La verdad el hervidor me salió buenísimo, hierve el agua en un minuto",
+      "esperado": "bueno",
+      "status": 200,
+      "clase": "malo",
+      "probabilidades": {
+        "bueno": 0.087,
+        "malo": 0.9109,
+        "neutro": 0.0021
+      },
+      "prioridad": "alta",
+      "palabras_desconocidas": [
+        "verdad",
+        "minuto"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.265,
+      "correcto": false
+    },
+    {
+      "n": 2,
+      "texto": "Pedí una freidora y me llegó una tostadora, nadie responde los correos",
+      "esperado": "malo",
+      "status": 200,
+      "clase": "malo",
+      "probabilidades": {
+        "bueno": 0.0005,
+        "malo": 0.9993,
+        "neutro": 0.0002
+      },
+      "prioridad": "alta",
+      "palabras_desconocidas": [
+        "tostadora",
+        "correos"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.136,
+      "correcto": true
+    },
+    {
+      "n": 3,
+      "texto": "El celular es normal, tiene buena cámara pero la batería dura poco",
+      "esperado": "neutro",
+      "status": 200,
+      "clase": "neutro",
+      "probabilidades": {
+        "bueno": 0.0,
+        "malo": 0.0,
+        "neutro": 1.0
+      },
+      "prioridad": "media",
+      "palabras_desconocidas": [
+        "batería"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.121,
+      "correcto": true
+    },
+    {
+      "n": 4,
+      "texto": "No es que sea malo, es que es derechamente excelente",
+      "esperado": "bueno",
+      "status": 200,
+      "clase": "neutro",
+      "probabilidades": {
+        "bueno": 0.1117,
+        "malo": 0.0384,
+        "neutro": 0.8499
+      },
+      "prioridad": "media",
+      "palabras_desconocidas": [
+        "sea",
+        "derechamente"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.112,
+      "correcto": false
+    },
+    {
+      "n": 5,
+      "texto": "Uff qué rapidez, solo se demoraron dos meses en mandar mi pedido",
+      "esperado": "malo",
+      "status": 200,
+      "clase": "malo",
+      "probabilidades": {
+        "bueno": 0.0006,
+        "malo": 0.999,
+        "neutro": 0.0004
+      },
+      "prioridad": "alta",
+      "palabras_desconocidas": [
+        "uff",
+        "rapidez",
+        "demoraron",
+        "meses",
+        "mandar"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.151,
+      "correcto": true
+    },
+    {
+      "n": 6,
+      "texto": "Compré un taladro y funciona como debería, nada más que agregar",
+      "esperado": "neutro",
+      "status": 200,
+      "clase": "neutro",
+      "probabilidades": {
+        "bueno": 0.0347,
+        "malo": 0.0179,
+        "neutro": 0.9475
+      },
+      "prioridad": "media",
+      "palabras_desconocidas": [
+        "taladro",
+        "debería",
+        "agregar"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.103,
+      "correcto": true
+    },
+    {
+      "n": 7,
+      "texto": "increible el producto, lo recomiendo 100%",
+      "esperado": "bueno",
+      "status": 200,
+      "clase": "bueno",
+      "probabilidades": {
+        "bueno": 0.9841,
+        "malo": 0.0147,
+        "neutro": 0.0012
+      },
+      "prioridad": "baja",
+      "palabras_desconocidas": [],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.122,
+      "correcto": true
+    },
+    {
+      "n": 8,
+      "texto": "Al principio me encantó, pero después de una semana se apagó y no prendió más",
+      "esperado": "malo",
+      "status": 200,
+      "clase": "malo",
+      "probabilidades": {
+        "bueno": 0.0167,
+        "malo": 0.9831,
+        "neutro": 0.0002
+      },
+      "prioridad": "alta",
+      "palabras_desconocidas": [],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.129,
+      "correcto": true
+    },
+    {
+      "n": 9,
+      "texto": "Es bonito pero caro, no sé si lo volvería a comprar",
+      "esperado": "neutro",
+      "status": 200,
+      "clase": "neutro",
+      "probabilidades": {
+        "bueno": 0.0504,
+        "malo": 0.0727,
+        "neutro": 0.877
+      },
+      "prioridad": "media",
+      "palabras_desconocidas": [
+        "sé"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.124,
+      "correcto": true
+    },
+    {
+      "n": 10,
+      "texto": "Bkn el parlante, suena fuerte y la batería dura harto",
+      "esperado": "bueno",
+      "status": 200,
+      "clase": "bueno",
+      "probabilidades": {
+        "bueno": 0.9908,
+        "malo": 0.0089,
+        "neutro": 0.0003
+      },
+      "prioridad": "baja",
+      "palabras_desconocidas": [
+        "batería"
+      ],
+      "version_modelo": "1.0.0",
+      "tiempo_ms": 0.119,
+      "correcto": true
+    }
+  ],
+  "invalidos": [
+    {
+      "cuerpo": {
+        "texto": ""
+      },
+      "status": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "string_too_short",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "String should have at least 1 character",
+            "input": "",
+            "ctx": {
+              "min_length": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cuerpo": {
+        "texto": "   "
+      },
+      "status": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "value_error",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "Value error, el comentario está vacío (solo tiene espacios)",
+            "input": "   ",
+            "ctx": {
+              "error": {}
+            }
+          }
+        ]
+      }
+    },
+    {
+      "cuerpo": {
+        "comentario": "campo equivocado"
+      },
+      "status": 422,
+      "respuesta": {
+        "detail": [
+          {
+            "type": "missing",
+            "loc": [
+              "body",
+              "texto"
+            ],
+            "msg": "Field required",
+            "input": {
+              "comentario": "campo equivocado"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

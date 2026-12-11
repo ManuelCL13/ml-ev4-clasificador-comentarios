@@ -1,0 +1,36 @@
+Equipo: {'cpu': 'AMD Ryzen 5 7600 6-Core Processor', 'nucleos_logicos': 12, 'ram_gb': 15.7, 'so': 'Windows 11 (build 10.0.26300)', 'python': '3.12.0', 'tensorflow': '2.21.0', 'keras': '3.15.1', 'onnxruntime': '1.32.0', 'tf2onnx': '1.17.0', 'hilos_cpu_medicion': 1}
+Train: 1680 | Test: 420 | test por clase: [140 140 140]
+Accuracy .keras en X_test: 97.3810% (la Ev3 informó 97,38 %)
+Vocabulario exportado: 738 palabras
+Parámetros: 18659
+Latencia Keras (llamada directa) media 32.69 ms, p95 33.29 ms
+Latencia Keras con texto (incluye TextVectorization) p95 36.03 ms
+Latencia Keras con model.predict() p95 32.66 ms
+  -> Base (.keras): acc 97.38% (+0.00 pp) | 267.1 KB (gzip 213.4) | 32.694 / p95 33.294 ms
+  -> TFLite float32 (referencia): acc 97.38% (+0.00 pp) | 85.8 KB (gzip 72.2) | 0.046 / p95 0.046 ms
+  -> TFLite dynamic range (int8): acc 97.38% (+0.00 pp) | 36.5 KB (gzip 24.6) | 0.045 / p95 0.045 ms
+  -> TFLite float16: acc 97.38% (+0.00 pp) | 50.7 KB (gzip 38.5) | 0.047 / p95 0.048 ms
+Poda 50 %: sin FT 96.67% | con FT 98.10% | sparsity real 50.0% (total 49.6%) | .keras 250.6 KB gzip 183.8 | tflite 85.8 KB gzip 45.1
+  -> Podado 50 % + fine-tuning (TFLite float32): acc 98.10% (+0.71 pp) | 85.8 KB (gzip 45.1) | 0.047 / p95 0.050 ms
+Poda 80 %: sin FT 47.14% | con FT 90.71% | sparsity real 80.0% (total 79.4%) | .keras 250.6 KB gzip 161.8 | tflite 85.8 KB gzip 24.5
+  -> Podado 80 % + fine-tuning (TFLite float32): acc 90.71% (-6.67 pp) | 85.8 KB (gzip 24.5) | 0.046 / p95 0.046 ms
+Poda 95 %: sin FT 33.33% | con FT 33.33% | sparsity real 95.0% (total 94.2%) | .keras 250.6 KB gzip 149.4 | tflite 85.8 KB gzip 11.5
+ONNX Runtime (float32): misma clase que Keras en 100.00% de X_test | máx. diferencia de probabilidad 6.56e-07
+  -> ONNX Runtime (float32): acc 97.38% (+0.00 pp) | 90.7 KB (gzip 71.3) | 0.451 / p95 0.469 ms
+ONNX Runtime cuantificado (int8 dinámico): misma clase que Keras en 100.00% de X_test | máx. diferencia de probabilidad 1.90e-02
+  -> ONNX Runtime cuantificado (int8 dinámico): acc 97.38% (+0.00 pp) | 48.7 KB (gzip 22.7) | 0.445 / p95 0.467 ms
+Podado 95 % en TFLite dynamic range: acc 33.33% | 36.5 KB
+                                  variante  accuracy  delta_pp  tamano_kb  tamano_gzip_kb  lat_media_ms  lat_p95_ms  cumple_calidad  cumple_velocidad  cumple_recursos  cumple_todo
+                             Base (.keras)     0.974     0.000    267.083         213.412        32.694      33.294            True             False            False        False
+               TFLite float32 (referencia)     0.974     0.000     85.789          72.177         0.046       0.046            True              True            False        False
+               TFLite dynamic range (int8)     0.974     0.000     36.516          24.600         0.045       0.045            True              True             True         True
+                            TFLite float16     0.974     0.000     50.738          38.473         0.047       0.048            True              True            False        False
+Podado 50 % + fine-tuning (TFLite float32)     0.981     0.714     85.789          45.110         0.047       0.050            True              True            False        False
+Podado 80 % + fine-tuning (TFLite float32)     0.907    -6.667     85.801          24.468         0.046       0.046           False              True            False        False
+                    ONNX Runtime (float32)     0.974     0.000     90.656          71.257         0.451       0.469            True              True            False        False
+ ONNX Runtime cuantificado (int8 dinámico)     0.974     0.000     48.706          22.668         0.445       0.467            True              True            False        False
+Límite de tamaño: 50 % de 85.8 KB = 42.9 KB
+Vectorizado idéntico a TextVectorization: X_test 420/420 | X_train 1680/1680 | casos difíciles 17/17
+Casos donde str.lower() de Python daría ids distintos a TensorFlow: ['Está BUENÍSIMO, lo recomiendo']
+Subconjunto fijo para CI: 210 comentarios | accuracy elegida 95.71% | podada 95 % 33.33%
+Métricas guardadas en resultados/metricas_ev4.json

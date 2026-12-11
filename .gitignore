@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+Evaluaci*4.docx
+~$*
+resultados/log_completo.txt
+resultados/log_uvicorn.txt
+informe/

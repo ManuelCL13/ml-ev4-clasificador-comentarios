@@ -1,0 +1,16 @@
+GET /salud -> {'estado': 'ok', 'modelo': 'modelo.tflite', 'version': '1.0.0', 'variante': 'TFLite dynamic range (int8) - LSTM Evaluación 3'}
+ 1. [X  ] malo   (esperado bueno ) b=0.087 m=0.911 n=0.002  La verdad el hervidor me salió buenísimo, hierve el agua en un minuto
+ 2. [OK ] malo   (esperado malo  ) b=0.001 m=0.999 n=0.000  Pedí una freidora y me llegó una tostadora, nadie responde los correos
+ 3. [OK ] neutro (esperado neutro) b=0.000 m=0.000 n=1.000  El celular es normal, tiene buena cámara pero la batería dura poco
+ 4. [X  ] neutro (esperado bueno ) b=0.112 m=0.038 n=0.850  No es que sea malo, es que es derechamente excelente
+ 5. [OK ] malo   (esperado malo  ) b=0.001 m=0.999 n=0.000  Uff qué rapidez, solo se demoraron dos meses en mandar mi pedido
+ 6. [OK ] neutro (esperado neutro) b=0.035 m=0.018 n=0.948  Compré un taladro y funciona como debería, nada más que agregar
+ 7. [OK ] bueno  (esperado bueno ) b=0.984 m=0.015 n=0.001  increible el producto, lo recomiendo 100%
+ 8. [OK ] malo   (esperado malo  ) b=0.017 m=0.983 n=0.000  Al principio me encantó, pero después de una semana se apagó y no prendió más
+ 9. [OK ] neutro (esperado neutro) b=0.050 m=0.073 n=0.877  Es bonito pero caro, no sé si lo volvería a comprar
+10. [OK ] bueno  (esperado bueno ) b=0.991 m=0.009 n=0.000  Bkn el parlante, suena fuerte y la batería dura harto
+Aciertos: 8 de 10
+POST /clasificar {"texto": ""} -> 422 String should have at least 1 character
+POST /clasificar {"texto": "   "} -> 422 Value error, el comentario está vacío (solo tiene espacios)
+POST /clasificar {"comentario": "campo equivocado"} -> 422 Field required
+Evidencia guardada en C:\Users\Manuel\Documents\CLAUDE CODE\ML EV3\EV4\resultados\evidencia_servicio.json
