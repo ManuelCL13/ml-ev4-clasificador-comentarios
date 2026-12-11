@@ -218,5 +218,13 @@
     "tamano_kb": 36.5234375,
     "accuracy_subconjunto": 0.3333333333333333
   },
-  "accuracy_subconjunto_elegida": 0.9571428571428572
+  "accuracy_subconjunto_elegida": 0.9571428571428572,
+  "memoria_mb": {
+    "keras_tensorflow": 360.7,
+    "servicio_litert": 53.7
+  },
+  "disco_librerias_mb": {
+    "tensorflow_keras": 1471,
+    "ai_edge_litert": 51
+  }
 }

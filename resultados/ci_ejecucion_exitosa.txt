@@ -1,0 +1,16 @@
+tests/test_servicio.py::test_salud PASSED
+tests/test_servicio.py::test_formato_respuesta PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo0] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo1] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo2] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo3] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo4] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo5] PASSED
+tests/test_servicio.py::test_vectorizado_igual_a_textvectorization PASSED
+tests/test_servicio.py::test_accuracy_subconjunto_fijo accuracy subconjunto: 0.9571
+PASSED
+tests/test_servicio.py::test_latencia_p95 latencia p95 (petición HTTP completa): 3.36 ms
+PASSED
+tests/test_servicio.py::test_tamano_modelo tamaño del modelo: 36.5 KB
+PASSED
+======================== 12 passed, 1 warning in 2.03s =========================

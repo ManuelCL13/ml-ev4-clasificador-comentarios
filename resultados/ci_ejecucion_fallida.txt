@@ -1,0 +1,18 @@
+tests/test_servicio.py::test_salud PASSED
+tests/test_servicio.py::test_formato_respuesta PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo0] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo1] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo2] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo3] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo4] PASSED
+tests/test_servicio.py::test_entradas_invalidas_son_rechazadas[cuerpo5] PASSED
+tests/test_servicio.py::test_vectorizado_igual_a_textvectorization PASSED
+tests/test_servicio.py::test_accuracy_subconjunto_fijo accuracy subconjunto: 0.3333
+tests/test_servicio.py::test_latencia_p95 latencia p95 (petición HTTP completa): 3.67 ms
+tests/test_servicio.py::test_tamano_modelo tamaño del modelo: 36.5 KB
+        print(f"accuracy subconjunto: {acc:.4f}")
+E       AssertionError: accuracy 33.33% < mínimo 93.70%
+E       assert 0.3333333333333333 >= 0.937
+tests/test_servicio.py:72: AssertionError
+FAILED tests/test_servicio.py::test_accuracy_subconjunto_fijo - AssertionError: accuracy 33.33% < mínimo 93.70%
+=================== 1 failed, 11 passed, 1 warning in 2.22s ====================
